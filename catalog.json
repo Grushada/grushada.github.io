@@ -1,52 +1,52 @@
 [
   {
     "id": 1,
-    "title": "Ты и я",
-    "emoji": "❤️",
-    "price": 2000,
-    "desc": "Романтичная баллада о вечной любви",
-    "tags": ["Love", "Romantic"],
+    "title": "На краю большой вселенной",
+    "emoji": "💫",
+    "price": 1000,
+    "desc": "Песня о том, на сколько наша вселенная большая..",
+    "tags": ["Веселая", "Добрая"],
     "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/big_void.png",
     "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/big_void.mp3"
   },
   {
     "id": 2,
-    "title": "Осенний дождь",
-    "emoji": "🌧️",
-    "price": 1500,
-    "desc": "Грустная мелодия под шум дождя",
-    "tags": ["Sad", "Autumn"],
-    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/song2.jpg",
-    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/song2.mp3"
+    "title": "Две тысячи двадцать семь — Огненный форсаж",
+    "emoji": "🌋",
+    "price": 1800,
+    "desc": "После покупки вы получаете видеоролик с песней",
+    "tags": [""],
+    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/ognenniy_forsazh.png",
+    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/ognenniy_forsazh.mp3"
   },
   {
     "id": 3,
-    "title": "В ритме солнца",
+    "title": "Песня об опасности комфорта",
     "emoji": "☀️",
     "price": 1800,
-    "desc": "Зажигательный летний хит",
+    "desc": "После покупки вы получаете видеоролик с песней",
     "tags": ["Happy", "Summer"],
-    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/song3.jpg",
-    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/song3.mp3"
+    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/opastnost_comforta.png",
+    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/opastnost_comforta.mp3"
   },
   {
     "id": 4,
-    "title": "Детская мечта",
+    "title": "Если физиков не будет",
     "emoji": "🧸",
-    "price": 1200,
-    "desc": "Добрая песенка для самых маленьких",
-    "tags": ["Kids", "Fairy"],
-    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/song4.jpg",
-    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/song4.mp3"
+    "price": 1800,
+    "desc": "После покупки вы получаете видеоролик с песней",
+    "tags": [""],
+    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/esli_net_fizhik.png",
+    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/esli_net_fizhik.mp3"
   },
   {
     "id": 5,
-    "title": "Звёздная ночь",
+    "title": "Год Огненной Козы",
     "emoji": "🌙",
-    "price": 2200,
-    "desc": "Таинственная композиция под звёздами",
-    "tags": ["Mystic", "Night"],
-    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/song5.jpg",
-    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/song5.mp3"
+    "price": 1800,
+    "desc": "После покупки вы получаете видеоролик с песней",
+    "tags": [""],
+    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/year_of_fire_koza.png",
+    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/year_of_fire_koza.mp3"
   }
 ]
