@@ -5,19 +5,19 @@
     "emoji": "💫",
     "price": 1000,
     "desc": "Песня о том, на сколько наша вселенная большая..",
-    "tags": ["Веселая", "Добрая"],
+    "tags": [""],
     "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/big_void.png",
     "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/big_void.mp3"
   },
   {
     "id": 2,
-    "title": "Две тысячи двадцать семь — Огненный форсаж",
+    "title": "Листопад",
     "emoji": "🌋",
     "price": 1800,
     "desc": "После покупки вы получаете видеоролик с песней",
     "tags": [""],
-    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/ognenniy_forsazh.png",
-    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/ognenniy_forsazh.mp3"
+    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/listopad.png",
+    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/listopad.mp3"
   },
   {
     "id": 3,
@@ -25,9 +25,9 @@
     "emoji": "☀️",
     "price": 1800,
     "desc": "После покупки вы получаете видеоролик с песней",
-    "tags": ["Happy", "Summer"],
-    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/opastnost_comforta.png",
-    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/opastnost_comforta.mp3"
+    "tags": [""],
+    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/na_vecherney_zorke.png",
+    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/na_vecherney_zorke.mp4"
   },
   {
     "id": 4,
@@ -36,8 +36,8 @@
     "price": 1800,
     "desc": "После покупки вы получаете видеоролик с песней",
     "tags": [""],
-    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/esli_net_fizhik.png",
-    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/esli_net_fizhik.mp3"
+    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/pohod_na_ural.png",
+    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/pohod_na_ural.mp4"
   },
   {
     "id": 5,
@@ -46,7 +46,7 @@
     "price": 1800,
     "desc": "После покупки вы получаете видеоролик с песней",
     "tags": [""],
-    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/year_of_fire_koza.png",
-    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/year_of_fire_koza.mp3"
+    "image": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/rano_utrom.png",
+    "audio": "https://raw.githubusercontent.com/Grushada/grushada.github.io/main/media/rano_utrom.mp3"
   }
 ]
